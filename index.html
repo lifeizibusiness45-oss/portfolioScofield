@@ -1,0 +1,2020 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="author" content="lifeizibusiness45@gmail.com" />
+        <meta
+            name="description"
+            content="Scofield Mohamed - Ingénieur Logiciel & Architecte de Solutions Digitales à Douala. Spécialiste des solutions sur mesure pour PME, Éducation et Gestion de Stocks."
+        />
+        <meta name="theme-color" content="#030304" />
+        <title>
+            Scofield Mohamed | Ingénieur Logiciel & Solutions Digitales
+        </title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            :root {
+                --bg-color: #030304;
+                --bg-secondary: #0a0a0b;
+                --bg-card: #121213;
+                --text-main: #ffffff;
+                --text-muted: #9ca3af;
+                --accent-primary: #2563eb;
+                --accent-glow: rgba(37, 99, 235, 0.4);
+                --border-color: #27272a;
+                --badge-bg: rgba(255, 255, 255, 0.08);
+                --wa-green: #25d366;
+                --wa-glow: rgba(37, 211, 102, 0.5);
+                --max-width: 1200px;
+                --header-height: 80px;
+                --radius: 12px;
+                --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            }
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                font-family: "Inter", sans-serif;
+                background-color: var(--bg-color);
+                color: var(--text-main);
+                line-height: 1.6;
+                overflow-x: hidden;
+            }
+            a {
+                text-decoration: none;
+                color: inherit;
+                transition: var(--transition);
+            }
+            ul {
+                list-style: none;
+            }
+            img {
+                max-width: 100%;
+                display: block;
+            }
+            h1,
+            h2,
+            h3 {
+                font-weight: 700;
+                letter-spacing: -0.03em;
+                line-height: 1.1;
+            }
+            h1 {
+                font-size: clamp(2.8rem, 6vw, 4.5rem);
+            }
+            h2 {
+                font-size: clamp(2rem, 4vw, 2.5rem);
+                margin-bottom: 1rem;
+            }
+            h3 {
+                font-size: clamp(1.1rem, 2vw, 1.25rem);
+                font-weight: 600;
+                margin-bottom: 0.5rem;
+            }
+            p {
+                color: var(--text-muted);
+                font-size: 1.05rem;
+            }
+            .text-accent {
+                color: var(--accent-primary);
+            }
+            .gradient-text {
+                background: linear-gradient(to right, #fff, #94a3b8);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+            .container {
+                max-width: var(--max-width);
+                margin: 0 auto;
+                padding: 0 24px;
+            }
+            .btn {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                padding: 14px 28px;
+                border-radius: 6px;
+                font-weight: 600;
+                font-size: 0.95rem;
+                transition: var(--transition);
+                cursor: pointer;
+                border: 1px solid transparent;
+                position: relative;
+                justify-content: center;
+            }
+            .btn-primary {
+                background-color: var(--accent-primary);
+                color: white;
+                box-shadow: 0 0 20px rgba(37, 99, 235, 0.3);
+            }
+            .btn-primary:hover {
+                background-color: #1d4ed8;
+                transform: translateY(-2px);
+            }
+            .btn-secondary {
+                background-color: transparent;
+                border-color: var(--border-color);
+                color: var(--text-main);
+            }
+            .btn-secondary:hover {
+                border-color: var(--text-main);
+                background-color: rgba(255, 255, 255, 0.05);
+            }
+            .btn-whatsapp {
+                background-color: var(--wa-green);
+                color: white;
+                box-shadow: 0 0 20px rgba(37, 211, 102, 0.3);
+            }
+            .btn-whatsapp:hover {
+                background-color: #20bd5a;
+                transform: translateY(-2px);
+                box-shadow: 0 0 25px rgba(37, 211, 102, 0.4);
+            }
+            .btn[data-tooltip]:hover::after {
+                content: attr(data-tooltip);
+                position: absolute;
+                bottom: 110%;
+                left: 50%;
+                transform: translateX(-50%);
+                background: #fff;
+                color: #000;
+                padding: 6px 12px;
+                border-radius: 4px;
+                font-size: 0.75rem;
+                white-space: nowrap;
+                font-weight: 600;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+                pointer-events: none;
+                z-index: 10;
+            }
+            .btn[data-demo="soon"] {
+                opacity: 0.7;
+                cursor: not-allowed;
+            }
+            .btn[data-demo="soon"]:hover::after {
+                content: "Bientôt disponible";
+                position: absolute;
+                bottom: 110%;
+                left: 50%;
+                transform: translateX(-50%);
+                background: #fff;
+                color: #000;
+                padding: 6px 12px;
+                border-radius: 4px;
+                font-size: 0.8rem;
+                white-space: nowrap;
+                font-weight: 600;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+                pointer-events: none;
+            }
+            .badge {
+                display: inline-block;
+                padding: 4px 12px;
+                border-radius: 50px;
+                font-size: 0.75rem;
+                font-weight: 700;
+                text-transform: uppercase;
+                letter-spacing: 0.05em;
+                margin-bottom: 1rem;
+            }
+            .badge-blue {
+                background: rgba(37, 99, 235, 0.15);
+                color: #60a5fa;
+                border: 1px solid rgba(37, 99, 235, 0.3);
+            }
+            .badge-green {
+                background: rgba(16, 185, 129, 0.15);
+                color: #34d399;
+                border: 1px solid rgba(16, 185, 129, 0.3);
+            }
+            .badge-purple {
+                background: rgba(139, 92, 246, 0.15);
+                color: #a78bfa;
+                border: 1px solid rgba(139, 92, 246, 0.3);
+            }
+            header {
+                position: fixed;
+                top: 0;
+                width: 100%;
+                height: var(--header-height);
+                background: rgba(3, 3, 4, 0.85);
+                backdrop-filter: blur(16px);
+                -webkit-backdrop-filter: blur(16px);
+                z-index: 1000;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            }
+            .nav-container {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                height: 100%;
+            }
+            .logo {
+                font-weight: 800;
+                font-size: 1.3rem;
+                letter-spacing: -0.04em;
+            }
+            .nav-links {
+                display: flex;
+                gap: 32px;
+                transition: var(--transition);
+            }
+            .nav-links a {
+                font-size: 0.95rem;
+                color: var(--text-muted);
+                font-weight: 500;
+            }
+            .nav-links a:hover {
+                color: var(--text-main);
+            }
+            .mobile-menu-btn {
+                display: none;
+                background: none;
+                border: none;
+                color: white;
+                font-size: 1.5rem;
+                cursor: pointer;
+                z-index: 1001;
+            }
+            .hero {
+                position: relative;
+                min-height: 100vh;
+                display: flex;
+                align-items: center;
+                padding-top: var(--header-height);
+                overflow: hidden;
+            }
+            #hero-canvas {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                z-index: -1;
+                opacity: 0.3;
+            }
+            .hero-grid {
+                display: grid;
+                grid-template-columns: 1.1fr 0.9fr;
+                gap: 60px;
+                align-items: center;
+            }
+            .hero-content {
+                max-width: 650px;
+            }
+            .hero-subtitle {
+                font-size: 1.2rem;
+                color: var(--accent-primary);
+                font-weight: 600;
+                margin-bottom: 1.5rem;
+                display: block;
+            }
+            .hero-slogan {
+                font-size: 1.25rem;
+                color: #d1d5db;
+                margin-bottom: 2.5rem;
+                border-left: 4px solid var(--accent-primary);
+                padding-left: 20px;
+                line-height: 1.4;
+            }
+            .hero-meta {
+                display: flex;
+                gap: 24px;
+                margin-bottom: 3rem;
+                font-size: 0.95rem;
+                color: var(--text-muted);
+                flex-wrap: wrap;
+            }
+            .meta-item {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+            }
+            .hero-visual {
+                position: relative;
+                display: flex;
+                justify-content: center;
+            }
+            .profile-img {
+                width: 400px;
+                height: 400px;
+                object-fit: cover;
+                border-radius: 24px;
+                box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                transform: perspective(1000px) rotateY(-5deg) rotateX(2deg);
+                transition: transform 0.5s ease;
+                background: linear-gradient(135deg, #1e3a8a, #030304);
+            }
+            .profile-img:hover {
+                transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+            }
+            section {
+                padding: 120px 0;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+            }
+            .section-header {
+                margin-bottom: 80px;
+                max-width: 700px;
+            }
+            .section-label {
+                color: var(--accent-primary);
+                text-transform: uppercase;
+                letter-spacing: 0.1em;
+                font-size: 0.85rem;
+                font-weight: 700;
+                margin-bottom: 1rem;
+                display: block;
+            }
+            .about-grid {
+                display: grid;
+                grid-template-columns: 1fr;
+                justify-content: center;
+            }
+            .stat-row {
+                display: flex;
+                gap: 40px;
+                margin-top: 40px;
+                padding-top: 40px;
+                border-top: 1px solid var(--border-color);
+                flex-wrap: wrap;
+            }
+            .stat h4 {
+                font-size: 2.5rem;
+                color: white;
+                margin-bottom: 5px;
+            }
+            .stat span {
+                font-size: 0.9rem;
+                color: var(--text-muted);
+                text-transform: uppercase;
+            }
+            .skills-wrapper {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 30px;
+            }
+            .skill-category {
+                background: var(--bg-card);
+                padding: 30px;
+                border-radius: var(--radius);
+                border: 1px solid var(--border-color);
+                transition: var(--transition);
+            }
+            .skill-category:hover {
+                border-color: var(--accent-primary);
+                transform: translateY(-5px);
+            }
+            .cat-title {
+                font-size: 1.1rem;
+                font-weight: 600;
+                margin-bottom: 20px;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+            .skill-list li {
+                margin-bottom: 12px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                color: #d1d5db;
+                font-size: 0.95rem;
+            }
+            .skill-level {
+                font-size: 0.75rem;
+                padding: 2px 8px;
+                border-radius: 4px;
+                font-weight: 700;
+                background: var(--badge-bg);
+                color: var(--text-muted);
+            }
+            .projects-grid {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 100px;
+            }
+            .project-card {
+                display: grid;
+                grid-template-columns: 1.2fr 1fr;
+                gap: 50px;
+                align-items: center;
+            }
+            .project-card.reverse {
+                grid-template-columns: 1fr 1.2fr;
+            }
+            .project-card.reverse .project-content {
+                order: -1;
+            }
+            .project-visual {
+                position: relative;
+                border-radius: var(--radius);
+                overflow: hidden;
+                aspect-ratio: 16/9;
+                border: 1px solid var(--border-color);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: rgba(255, 255, 255, 0.2);
+            }
+            .visual-grad-1 {
+                background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            }
+            .visual-grad-2 {
+                background: linear-gradient(135deg, #0f172a 0%, #581c87 100%);
+            }
+            .visual-grad-3 {
+                background: linear-gradient(135deg, #0f172a 0%, #064e3b 100%);
+            }
+            .visual-icon {
+                width: 80px;
+                height: 80px;
+                opacity: 0.8;
+            }
+
+            /* ========== NOUVEAU : IMAGE + VIDEO PROJET ========== */
+            .project-visual img.project-img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                position: absolute;
+                top: 0;
+                left: 0;
+                border-radius: var(--radius);
+            }
+            .project-visual video.project-video {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                position: absolute;
+                top: 0;
+                left: 0;
+            }
+            .play-overlay {
+                position: absolute;
+                inset: 0;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background: rgba(0, 0, 0, 0.4);
+                cursor: pointer;
+                z-index: 2;
+                transition: background 0.3s;
+                border-radius: var(--radius);
+            }
+            .play-overlay:hover {
+                background: rgba(0, 0, 0, 0.2);
+            }
+            .play-btn {
+                width: 64px;
+                height: 64px;
+                background: rgba(37, 99, 235, 0.9);
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                transition: transform 0.2s;
+            }
+            .play-overlay:hover .play-btn {
+                transform: scale(1.1);
+            }
+            .play-btn svg {
+                width: 28px;
+                height: 28px;
+                fill: white;
+                margin-left: 4px;
+            }
+            .video-modal {
+                display: none;
+                position: fixed;
+                inset: 0;
+                background: rgba(0, 0, 0, 0.92);
+                z-index: 9998;
+                align-items: center;
+                justify-content: center;
+            }
+            .video-modal.open {
+                display: flex;
+            }
+            .video-modal-inner {
+                position: relative;
+                width: 90%;
+                max-width: 900px;
+            }
+            .video-modal video,
+            .video-modal iframe {
+                width: 100%;
+                aspect-ratio: 16/9;
+                border-radius: var(--radius);
+                display: block;
+            }
+            .video-close {
+                position: absolute;
+                top: -40px;
+                right: 0;
+                background: none;
+                border: none;
+                color: white;
+                font-size: 2rem;
+                cursor: pointer;
+                line-height: 1;
+            }
+            /* ========== FIN NOUVEAU ========== */
+
+            .project-content h3 {
+                font-size: clamp(1.4rem, 3vw, 2rem);
+                margin-bottom: 1rem;
+                color: white;
+            }
+            .project-impact {
+                background: rgba(37, 99, 235, 0.08);
+                border-left: 3px solid var(--accent-primary);
+                padding: 15px 20px;
+                margin: 20px 0;
+                border-radius: 0 8px 8px 0;
+            }
+            .project-impact p {
+                color: #e0e7ff;
+                font-size: 0.95rem;
+                margin: 0;
+            }
+            .project-impact strong {
+                color: white;
+                font-weight: 700;
+            }
+            .tech-stack {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+                margin: 25px 0;
+            }
+            .tech-pill {
+                font-size: 0.85rem;
+                padding: 6px 14px;
+                background: var(--badge-bg);
+                border-radius: 20px;
+                color: #d1d5db;
+            }
+            .project-actions {
+                display: flex;
+                gap: 15px;
+                margin-top: 30px;
+            }
+            .btn-small {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+            .process-steps {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+                gap: 30px;
+                text-align: center;
+            }
+            .process-step {
+                background: var(--bg-card);
+                padding: 30px 20px;
+                border-radius: var(--radius);
+                border: 1px solid var(--border-color);
+                position: relative;
+            }
+            .step-icon {
+                width: 50px;
+                height: 50px;
+                margin: 0 auto 20px;
+                background: rgba(37, 99, 235, 0.1);
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: var(--accent-primary);
+            }
+            .step-number {
+                font-size: 3rem;
+                font-weight: 800;
+                color: rgba(255, 255, 255, 0.08);
+                position: absolute;
+                top: 10px;
+                right: 20px;
+                line-height: 1;
+            }
+            .sectors-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 30px;
+            }
+            .sector-card {
+                background: var(--bg-card);
+                padding: 40px;
+                border-radius: var(--radius);
+                border: 1px solid var(--border-color);
+                text-align: center;
+                transition: var(--transition);
+            }
+            .sector-card:hover {
+                transform: translateY(-5px);
+                border-color: var(--accent-primary);
+            }
+            .sector-icon {
+                width: 60px;
+                height: 60px;
+                margin: 0 auto 20px;
+                background: rgba(255, 255, 255, 0.05);
+                border-radius: 12px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: var(--accent-primary);
+                font-size: 1.5rem;
+            }
+            .sector-card h3 {
+                color: white;
+                font-size: 1.25rem;
+                margin-bottom: 10px;
+            }
+
+            /* ========== TEMOIGNAGES ========== */
+            .testimonials-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 30px;
+                margin-top: 20px;
+            }
+            .testimonial-card {
+                background: var(--bg-card);
+                padding: 35px;
+                border-radius: var(--radius);
+                border: 1px solid var(--border-color);
+                transition: var(--transition);
+                position: relative;
+            }
+            .testimonial-card:hover {
+                border-color: var(--accent-primary);
+                transform: translateY(-5px);
+            }
+            .quote-icon {
+                font-size: 3rem;
+                color: var(--accent-primary);
+                opacity: 0.4;
+                line-height: 1;
+                margin-bottom: 15px;
+                font-family: Georgia, serif;
+            }
+            .testimonial-text {
+                color: #d1d5db;
+                font-size: 1rem;
+                line-height: 1.7;
+                margin-bottom: 25px;
+                font-style: italic;
+            }
+            .testimonial-author {
+                display: flex;
+                align-items: center;
+                gap: 14px;
+                border-top: 1px solid var(--border-color);
+                padding-top: 20px;
+            }
+            .author-avatar {
+                width: 46px;
+                height: 46px;
+                border-radius: 50%;
+                background: linear-gradient(
+                    135deg,
+                    var(--accent-primary),
+                    #7c3aed
+                );
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: 700;
+                font-size: 1rem;
+                color: white;
+                flex-shrink: 0;
+            }
+            .author-name {
+                font-weight: 600;
+                color: white;
+                font-size: 0.95rem;
+            }
+            .author-role {
+                font-size: 0.85rem;
+                color: var(--text-muted);
+            }
+            /* ========== FIN TEMOIGNAGES ========== */
+
+            .timeline-item {
+                position: relative;
+                padding-left: 40px;
+                margin-bottom: 60px;
+                border-left: 2px solid var(--border-color);
+            }
+            .timeline-item::before {
+                content: "";
+                position: absolute;
+                left: -6px;
+                top: 0;
+                width: 10px;
+                height: 10px;
+                border-radius: 50%;
+                background: var(--accent-primary);
+                box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.2);
+            }
+            .role-title {
+                font-size: 1.4rem;
+                color: white;
+                font-weight: 600;
+            }
+            .company-name {
+                font-size: 1.1rem;
+                color: var(--accent-primary);
+                margin-bottom: 15px;
+            }
+            .date-range {
+                font-size: 0.9rem;
+                color: var(--text-muted);
+                margin-bottom: 20px;
+                display: inline-block;
+                font-family: monospace;
+            }
+            .contact-box {
+                background: linear-gradient(145deg, var(--bg-card), #0a0a0b);
+                padding: 60px;
+                border-radius: 20px;
+                border: 1px solid var(--border-color);
+                text-align: center;
+            }
+            .contact-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 30px;
+                margin-top: 40px;
+            }
+            .contact-item h5 {
+                color: white;
+                margin-bottom: 5px;
+            }
+            .contact-item a {
+                color: var(--accent-primary);
+                font-weight: 600;
+            }
+            .availability-badge {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                background: rgba(16, 185, 129, 0.1);
+                color: #34d399;
+                padding: 8px 16px;
+                border-radius: 50px;
+                font-size: 0.9rem;
+                font-weight: 600;
+                margin-top: 20px;
+                border: 1px solid rgba(16, 185, 129, 0.2);
+            }
+            footer {
+                padding: 60px 0 30px;
+                text-align: center;
+                border-top: 1px solid var(--border-color);
+                color: var(--text-muted);
+                font-size: 0.9rem;
+            }
+            .social-links {
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+                margin-bottom: 20px;
+            }
+            .social-links a svg {
+                width: 24px;
+                height: 24px;
+                fill: var(--text-muted);
+                transition: var(--transition);
+                position: relative;
+            }
+            .social-links a:hover svg {
+                fill: white;
+                transform: translateY(-3px);
+            }
+            .social-links a[data-tooltip]:hover::after {
+                content: attr(data-tooltip);
+                position: absolute;
+                bottom: 130%;
+                left: 50%;
+                transform: translateX(-50%);
+                background: #fff;
+                color: #000;
+                padding: 6px 12px;
+                border-radius: 4px;
+                font-size: 0.75rem;
+                font-weight: 600;
+                white-space: nowrap;
+            }
+            .whatsapp-float {
+                position: fixed;
+                width: 60px;
+                height: 60px;
+                bottom: 30px;
+                right: 30px;
+                background-color: #25d366;
+                color: #fff;
+                border-radius: 50px;
+                text-align: center;
+                font-size: 30px;
+                box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+                z-index: 9999;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                opacity: 0;
+                animation: fadeInUp 1s ease-out 2s forwards;
+                transition: all 0.3s ease;
+            }
+            .whatsapp-float:hover {
+                transform: scale(1.1);
+                box-shadow: 0 4px 25px rgba(37, 211, 102, 0.7);
+            }
+            .whatsapp-float svg {
+                width: 32px;
+                height: 32px;
+                fill: white;
+            }
+            .whatsapp-float .tooltip-text {
+                visibility: hidden;
+                width: max-content;
+                background-color: #333;
+                color: #fff;
+                text-align: center;
+                border-radius: 6px;
+                padding: 5px 10px;
+                position: absolute;
+                z-index: 1;
+                right: 70px;
+                top: 50%;
+                transform: translateY(-50%);
+                opacity: 0;
+                transition: opacity 0.3s;
+                font-size: 0.8rem;
+                font-weight: 500;
+            }
+            .whatsapp-float:hover .tooltip-text {
+                visibility: visible;
+                opacity: 1;
+            }
+            @keyframes fadeInUp {
+                from {
+                    opacity: 0;
+                    transform: translateY(20px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+            .reveal {
+                opacity: 0;
+                transform: translateY(30px);
+                transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+            }
+            .reveal.active {
+                opacity: 1;
+                transform: translateY(0);
+            }
+            @media (max-width: 900px) {
+                .hero-grid,
+                .project-card,
+                .project-card.reverse {
+                    grid-template-columns: 1fr;
+                    gap: 40px;
+                }
+                .hero-content {
+                    text-align: center;
+                    margin: 0 auto;
+                }
+                .hero-slogan {
+                    border-left: none;
+                    border-top: 2px solid var(--accent-primary);
+                    padding-top: 15px;
+                    padding-left: 0;
+                    display: inline-block;
+                }
+                .project-content {
+                    order: 0 !important;
+                }
+                .stat-row {
+                    justify-content: center;
+                    gap: 20px;
+                }
+            }
+            @media (max-width: 768px) {
+                .nav-links {
+                    display: none;
+                    position: absolute;
+                    top: var(--header-height);
+                    left: 0;
+                    width: 100%;
+                    background-color: var(--bg-card);
+                    flex-direction: column;
+                    padding: 30px;
+                    gap: 20px;
+                    border-bottom: 1px solid var(--border-color);
+                    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+                }
+                .nav-links.active {
+                    display: flex;
+                }
+                .mobile-menu-btn {
+                    display: block;
+                }
+                .process-steps,
+                .sectors-grid {
+                    grid-template-columns: 1fr;
+                }
+                .contact-grid {
+                    grid-template-columns: 1fr;
+                    gap: 20px;
+                }
+                .project-visual {
+                    aspect-ratio: 4/3;
+                }
+                .profile-img {
+                    width: 260px;
+                    height: 260px;
+                    margin: 0 auto;
+                }
+                .contact-box {
+                    padding: 30px;
+                }
+                .hero-actions {
+                    flex-direction: column;
+                }
+                .hero-actions .btn {
+                    width: 100%;
+                }
+                .whatsapp-float {
+                    width: 52px;
+                    height: 52px;
+                    bottom: 20px;
+                    right: 20px;
+                }
+                .whatsapp-float svg {
+                    width: 28px;
+                    height: 28px;
+                }
+                .testimonials-grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+            @media (max-width: 480px) {
+                .container {
+                    padding: 0 16px;
+                }
+                h1 {
+                    font-size: 2.5rem;
+                }
+                .project-impact {
+                    border-left: none;
+                    border-top: 3px solid var(--accent-primary);
+                    padding: 15px 0;
+                    border-radius: 0;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="container nav-container">
+                <a href="#" class="logo"
+                    >Scofield<span class="text-accent">.dev</span></a
+                >
+                <nav>
+                    <ul class="nav-links" id="nav-links">
+                        <li><a href="#about">Expertise</a></li>
+                        <li><a href="#projects">Réalisations</a></li>
+                        <li><a href="#process">Méthode</a></li>
+                        <li><a href="#sectors">Secteurs</a></li>
+                        <li><a href="#testimonials">Témoignages</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <button
+                    class="mobile-menu-btn"
+                    onclick="toggleMenu()"
+                    aria-label="Menu"
+                >
+                    ☰
+                </button>
+            </div>
+        </header>
+
+        <section class="hero">
+            <canvas id="hero-canvas"></canvas>
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <span class="hero-subtitle"
+                        >Ingénieur Logiciel Full-Stack</span
+                    >
+                    <h1>Mohamed Ali</h1>
+                    <div class="hero-slogan">
+                        "Je ne suis pas juste un développeur. Je suis
+                        l'architecte qui transforme le chaos administratif des
+                        entreprises camerounaises en systèmes digitaux fluides
+                        et rentables."
+                    </div>
+                    <div class="hero-meta">
+                        <div class="meta-item">📍 Douala, CM</div>
+                        <div class="meta-item">🎓 IUT Ngaoundéré</div>
+                    </div>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary"
+                            >Voir mes solutions</a
+                        >
+                        <a href="#contact" class="btn btn-secondary"
+                            >Discuter de votre projet</a
+                        >
+                    </div>
+                </div>
+                <div class="hero-visual reveal">
+                    <img
+                        src="Mhd.jpeg"
+                        alt="Scofield Mohamed - Ingénieur Logiciel Full-Stack"
+                        class="profile-img"
+                    />
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <div class="about-grid reveal">
+                    <div style="max-width: 800px; text-align: center">
+                        <span class="section-label">Mon Histoire</span>
+                        <h2>
+                            Comprendre le terrain pour mieux le digitaliser.
+                        </h2>
+                        <br />
+                        <p>
+                            Mon parcours n'a pas commencé devant un écran, mais
+                            dans les coulisses des administrations de Douala.
+                            J'ai vu des secrétaires passer des nuits à calculer
+                            des bulletins de notes à la main, et des gérants de
+                            PME perdre des milliers de FCFA à cause de stocks
+                            mal gérés sur des cahiers.
+                        </p>
+                        <br />
+                        <p>
+                            C'est cette réalité que je combats chaque jour. Je
+                            ne vends pas du code, je vends du
+                            <strong>temps</strong> et de la
+                            <strong>précision</strong>. En combinant une rigueur
+                            d'ingénieur logiciel avec une profonde connaissance
+                            des défis locaux, je conçois des outils qui ne
+                            nécessitent pas d'être un expert informatique pour
+                            être utilisés. Simples. Robustes. Efficaces.
+                        </p>
+                        <div class="stat-row">
+                            <div class="stat">
+                                <h4>12+</h4>
+                                <span>Projets Livrés</span>
+                            </div>
+                            <div class="stat">
+                                <h4>5</h4>
+                                <span>Clients Accompagnés</span>
+                            </div>
+                            <div class="stat">
+                                <h4>3+</h4>
+                                <span>Années d'Expérience</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" style="background-color: var(--bg-secondary)">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-label">Stack Technique</span>
+                    <h2>Des outils maîtrisés pour des résultats concrets.</h2>
+                </div>
+                <div class="skills-wrapper reveal">
+                    <div class="skill-category">
+                        <div class="cat-title">🖥️ Architecture & Back-End</div>
+                        <ul class="skill-list">
+                            <li>
+                                PHP / Laravel
+                                <span class="skill-level">Production</span>
+                            </li>
+                            <li>
+                                MySQL / PostgreSQL
+                                <span class="skill-level"
+                                    >Optimisation Avancée</span
+                                >
+                            </li>
+                            <li>
+                                API REST
+                                <span class="skill-level">Sécurisée</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <div class="cat-title">🎨 Interface Utilisateur</div>
+                        <ul class="skill-list">
+                            <li>
+                                HTML5 / CSS3
+                                <span class="skill-level">Pixel Perfect</span>
+                            </li>
+                            <li>
+                                JavaScript (ES6+)
+                                <span class="skill-level">Moderne</span>
+                            </li>
+                            <li>
+                                React.js
+                                <span class="skill-level"
+                                    >Intégration Composants</span
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <div class="cat-title">⚙️ Méthodologie & Outils</div>
+                        <ul class="skill-list">
+                            <li>
+                                Git / GitHub
+                                <span class="skill-level"
+                                    >Gestion de Version</span
+                                >
+                            </li>
+                            <li>
+                                Méthode Agile
+                                <span class="skill-level"
+                                    >Gestion de Projet</span
+                                >
+                            </li>
+                            <li>
+                                Déploiement Cloud
+                                <span class="skill-level"
+                                    >Vercel / Netlify</span
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-label">Portfolio</span>
+                    <h2>Solutions qui créent de la valeur.</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- PROJET 1 -->
+                    <article class="project-card reveal">
+                        <!-- ZONE VISUELLE : remplacez VIDEO_URL_1 par votre lien vidéo, et PROJECT_IMG_1.jpg par votre image -->
+                        <div
+                            class="project-visual visual-grad-1"
+                            id="visual-p1"
+                        >
+                            <!-- Pour ajouter une image : décommentez la ligne ci-dessous et remplacez PROJECT_IMG_1.jpg -->
+                            <img
+                                src="Opera Instantané_2026-06-08_165353_127.0.0.1.png"
+                                alt="Aperçu Suivi d'Objectifs"
+                                class="project-img"
+                            />
+
+                            <!-- Icône par défaut (masquée si image/video ajoutée) -->
+                            <svg
+                                class="visual-icon"
+                                fill="currentColor"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    d="M12 2a10 10 0 100 20A10 10 0 0012 2zm0 18a8 8 0 110-16 8 8 0 010 16zm0-12a4 4 0 100 8 4 4 0 000-8z"
+                                />
+                            </svg>
+
+                            <!-- Bouton Play vidéo — remplacez VIDEO_URL_1 par votre vrai lien (MP4 local ou YouTube) -->
+                            <div
+                                class="play-overlay"
+                                onclick="openVideo('VIDEO_URL_1', 'local')"
+                                title="Voir la démo vidéo"
+                            >
+                                <div class="play-btn">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M8 5v14l11-7z" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="badge badge-blue"
+                                >Productivité Personnelle</span
+                            >
+                            <h3>Application de Suivi d'Objectifs</h3>
+                            <div class="project-impact">
+                                <p>
+                                    <strong>Impact :</strong> Mise en place d'un
+                                    système personnel de suivi d'objectifs à
+                                    court, moyen et long terme avec tableaux de
+                                    bord de progression et rappels automatiques.
+                                </p>
+                            </div>
+                            <p>
+                                Une application web développée pour répondre à
+                                un besoin personnel de structuration. Elle
+                                permet de définir des objectifs SMART, de les
+                                découper en étapes actionnables, de suivre la
+                                progression via des indicateurs visuels et de
+                                maintenir une discipline quotidienne grâce aux
+                                rappels.
+                            </p>
+                            <p>
+                                <strong>Apport clé :</strong> Clarté dans la
+                                priorisation des tâches et visibilité constante
+                                sur la progression.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-pill">PHP</span>
+                                <span class="tech-pill">MySQL</span>
+                                <span class="tech-pill">JavaScript</span>
+                                <span class="tech-pill">CSS3</span>
+                            </div>
+                            <div class="project-actions">
+                                <a
+                                    href="https://github.com/lifeizibusiness45-oss"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-secondary btn-small"
+                                    >Voir le Code (GitHub)</a
+                                >
+                                <button
+                                    class="btn btn-primary btn-small"
+                                    onclick="openVideo('VIDEO_URL_1', 'local')"
+                                >
+                                    ▶ Démo Vidéo
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PROJET 2 -->
+                    <article class="project-card reverse reveal">
+                        <div
+                            class="project-visual visual-grad-2"
+                            id="visual-p2"
+                        >
+                            <img
+                                src="Annotation 2025-01-25 230421.png"
+                                alt="Aperçu Gestion Académique"
+                                class="project-img"
+                            />
+                            <svg
+                                class="visual-icon"
+                                fill="currentColor"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    d="M12 3L1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"
+                                />
+                            </svg>
+                            <div
+                                class="play-overlay"
+                                onclick="openVideo('2025-12-25 09-43-08.mkv', 'local')"
+                                title="Voir la démo vidéo"
+                            >
+                                <div class="play-btn">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M8 5v14l11-7z" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="badge badge-blue">Éducation</span>
+                            <h3>Système de Gestion Académique</h3>
+                            <div class="project-impact">
+                                <p>
+                                    <strong>Impact :</strong> Automatisation
+                                    complète du cycle de gestion des notes pour
+                                    une université : saisie, calcul des
+                                    moyennes, génération des bulletins et
+                                    archivage numérique.
+                                </p>
+                            </div>
+                            <p>
+                                Plateforme web conçue pour répondre aux besoins
+                                réels d'une administration universitaire. Elle
+                                centralise la saisie des notes par les
+                                enseignants, calcule automatiquement les
+                                moyennes par matière et par semestre, génère les
+                                relevés de notes au format PDF et offre un
+                                tableau de bord complet à la direction.
+                            </p>
+                            <p>
+                                <strong>Apport clé :</strong> Élimination des
+                                erreurs de calcul manuelles et réduction
+                                drastique du temps de traitement en période
+                                d'examens.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-pill">PHP</span>
+                                <span class="tech-pill">MySQL</span>
+                                <span class="tech-pill">Bootstrap</span>
+                                <span class="tech-pill">TCPDF</span>
+                                <span class="tech-pill">AJAX</span>
+                            </div>
+                            <div class="project-actions">
+                                <a
+                                    href="https://github.com/lifeizibusiness45-oss"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-secondary btn-small"
+                                    >Voir le Code (GitHub)</a
+                                >
+                                <button
+                                    class="btn btn-primary btn-small"
+                                    onclick="openVideo('VIDEO_URL_2', 'local')"
+                                >
+                                    ▶ Démo Vidéo
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PROJET 3 -->
+                    <article class="project-card reveal">
+                        <div
+                            class="project-visual visual-grad-3"
+                            id="visual-p3"
+                        >
+                            <img
+                                src="Capture.PNG"
+                                alt="Aperçu Gestion des Stocks"
+                                class="project-img"
+                            />
+                            <svg
+                                class="visual-icon"
+                                fill="currentColor"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    d="M20 13H4c-.55 0-1 .45-1 1v6c0 .55.45 1 1 1h16c.55 0 1-.45 1-1v-6c0-.55-.45-1-1-1zM7 19c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zM20 3H4c-.55 0-1 .45-1 1v6c0 .55.45 1 1 1h16c.55 0 1-.45 1-1V4c0-.55-.45-1-1-1zM7 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"
+                                />
+                            </svg>
+                            <div
+                                class="play-overlay"
+                                onclick="openVideo('0608(1).mp4', 'local')"
+                                title="Voir la démo vidéo"
+                            >
+                                <div class="play-btn">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M8 5v14l11-7z" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="badge badge-purple"
+                                >Logistique & Commerce</span
+                            >
+                            <h3>Système de Gestion des Stocks</h3>
+                            <div class="project-impact">
+                                <p>
+                                    <strong>Impact :</strong> Suivi en temps
+                                    réel des entrées et sorties de marchandises
+                                    avec alertes automatiques de rupture de
+                                    stock et rapports financiers instantanés.
+                                </p>
+                            </div>
+                            <p>
+                                Application web développée pour les PME de
+                                distribution et de commerce. Elle permet de
+                                gérer les produits, fournisseurs et mouvements
+                                de stock, d'obtenir des alertes de seuil
+                                critique et de générer des rapports sur les
+                                marges bénéficiaires. Remplace définitivement
+                                les cahiers et tableurs manuels sources
+                                d'erreurs.
+                            </p>
+                            <p>
+                                <strong>Apport clé :</strong> Maîtrise totale
+                                des flux de marchandises et prise de décision
+                                basée sur des données fiables en temps réel.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-pill">PHP</span>
+                                <span class="tech-pill">MySQL</span>
+                                <span class="tech-pill">Chart.js</span>
+                                <span class="tech-pill">Bootstrap</span>
+                                <span class="tech-pill">AJAX</span>
+                            </div>
+                            <div class="project-actions">
+                                <a
+                                    href="https://github.com/lifeizibusiness45-oss"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-secondary btn-small"
+                                    >Voir le Code (GitHub)</a
+                                >
+                                <button
+                                    class="btn btn-primary btn-small"
+                                    onclick="openVideo('0608(1).mp4', 'local')"
+                                >
+                                    ▶ Démo Vidéo
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODAL VIDÉO -->
+        <div
+            class="video-modal"
+            id="videoModal"
+            onclick="closeVideoOnBg(event)"
+        >
+            <div class="video-modal-inner">
+                <button class="video-close" onclick="closeVideo()">✕</button>
+                <video id="modalVideo" controls style="display: none"></video>
+                <iframe
+                    id="modalIframe"
+                    frameborder="0"
+                    allowfullscreen
+                    style="
+                        display: none;
+                        width: 100%;
+                        aspect-ratio: 16/9;
+                        border-radius: 12px;
+                    "
+                ></iframe>
+            </div>
+        </div>
+
+        <section id="process" style="background-color: var(--bg-secondary)">
+            <div class="container">
+                <div
+                    class="section-header reveal"
+                    style="text-align: center; margin: 0 auto 60px"
+                >
+                    <span class="section-label">Méthodologie</span>
+                    <h2>Comment je travaille</h2>
+                </div>
+                <div class="process-steps reveal">
+                    <div class="process-step">
+                        <div class="step-number">01</div>
+                        <div class="step-icon">
+                            <svg
+                                width="24"
+                                height="24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                                ></path>
+                            </svg>
+                        </div>
+                        <h3>Découverte</h3>
+                        <p style="font-size: 0.9rem; margin-top: 10px">
+                            Analyse approfondie de vos besoins actuels et
+                            identification des goulots d'étranglement.
+                        </p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">02</div>
+                        <div class="step-icon">
+                            <svg
+                                width="24"
+                                height="24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                                ></path>
+                            </svg>
+                        </div>
+                        <h3>Proposition</h3>
+                        <p style="font-size: 0.9rem; margin-top: 10px">
+                            Présentation d'une solution sur mesure avec un devis
+                            transparent et délai défini.
+                        </p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">03</div>
+                        <div class="step-icon">
+                            <svg
+                                width="24"
+                                height="24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                                ></path>
+                            </svg>
+                        </div>
+                        <h3>Développement</h3>
+                        <p style="font-size: 0.9rem; margin-top: 10px">
+                            Construction itérative de votre solution avec des
+                            points de validation réguliers.
+                        </p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">04</div>
+                        <div class="step-icon">
+                            <svg
+                                width="24"
+                                height="24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    d="M5 13l4 4L19 7"
+                                ></path>
+                            </svg>
+                        </div>
+                        <h3>Livraison</h3>
+                        <p style="font-size: 0.9rem; margin-top: 10px">
+                            Mise en ligne, formation de vos équipes et support
+                            technique réactif.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sectors">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-label">Expertise</span>
+                    <h2>Secteurs d'Intervention</h2>
+                </div>
+                <div class="sectors-grid reveal">
+                    <div class="sector-card">
+                        <div class="sector-icon">
+                            <svg
+                                width="24"
+                                height="24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                viewBox="0 0 24 24"
+                            >
+                                <path d="M12 14l9-5-9-5-9 5 9 5z" />
+                                <path
+                                    d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"
+                                />
+                            </svg>
+                        </div>
+                        <h3>Éducation & Université</h3>
+                        <p>
+                            Systèmes de gestion académique, notes, bulletins et
+                            emplois du temps pour établissements scolaires.
+                        </p>
+                    </div>
+                    <div class="sector-card">
+                        <div class="sector-icon">
+                            <svg
+                                width="24"
+                                height="24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"
+                                />
+                            </svg>
+                        </div>
+                        <h3>Commerce & Distribution</h3>
+                        <p>
+                            Gestion de stocks, facturation et tableaux de bord
+                            pour détaillants et supermarchés.
+                        </p>
+                    </div>
+                    <div class="sector-card">
+                        <div class="sector-icon">
+                            <svg
+                                width="24"
+                                height="24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"
+                                />
+                            </svg>
+                        </div>
+                        <h3>Productivité & Outils Métiers</h3>
+                        <p>
+                            Applications sur mesure pour automatiser les tâches
+                            répétitives et améliorer l'efficacité des équipes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEMOIGNAGES -->
+        <section
+            id="testimonials"
+            style="background-color: var(--bg-secondary)"
+        >
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-label">Ils témoignent</span>
+                    <h2>Ce que disent mes clients.</h2>
+                </div>
+                <div class="testimonials-grid reveal">
+                    <div class="testimonial-card">
+                        <div class="quote-icon">"</div>
+                        <p class="testimonial-text">
+                            Scofield a transformé la gestion de mon activité.
+                            Avant, je passais des heures sur des cahiers et des
+                            erreurs de calcul me coûtaient cher. Son système de
+                            gestion de stocks est simple à utiliser et je vois
+                            mes chiffres en temps réel. Un vrai professionnel,
+                            je recommande sans hésiter.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AL</div>
+                            <div>
+                                <div class="author-name">Ali Abakar</div>
+                                <div class="author-role">
+                                    Gérant PME, Ngaoundéré
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="quote-icon">"</div>
+                        <p class="testimonial-text">
+                            J'avais besoin d'une solution rapide pour mon
+                            établissement et Scofield a livré bien au-delà de
+                            mes attentes. Le système est stable, les bulletins
+                            se génèrent automatiquement et mon équipe l'a pris
+                            en main très facilement. Sérieux et compétent.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">BO</div>
+                            <div>
+                                <div class="author-name">Ahmadou ben hafis</div>
+                                <div class="author-role">
+                                    Directeur d'établissement, Cameroun
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" style="background-color: var(--bg-color)">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-label">Mon Parcours</span>
+                    <h2>Expérience & Formation</h2>
+                </div>
+                <div class="timeline reveal">
+                    <div class="timeline-item">
+                        <span class="date-range">2023 – Présent</span>
+                        <h3 class="role-title">Ingénieur Logiciel Freelance</h3>
+                        <div class="company-name">
+                            Scofield.dev • Douala, Cameroun
+                        </div>
+                        <p>
+                            Conception et déploiement de solutions digitales
+                            pour des PME et institutions éducatives.
+                            Spécialisation dans l'automatisation des processus
+                            métiers et l'optimisation des flux de données.
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date-range">2022 – 2023</span>
+                        <h3 class="role-title">Développeur Full-Stack</h3>
+                        <div class="company-name">
+                            Projets Académiques • Ngaoundéré
+                        </div>
+                        <p>
+                            Développement d'applications web complètes dans un
+                            environnement universitaire, avec un focus sur
+                            l'architecture MVC et la sécurité des bases de
+                            données.
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date-range">2020 – 2023</span>
+                        <h3 class="role-title">DUT Génie Logiciel</h3>
+                        <div class="company-name">IUT de Ngaoundéré</div>
+                        <p>
+                            Formation d'ingénieur couvrant l'algorithmique, les
+                            systèmes de gestion de bases de données, le génie
+                            logiciel et le développement web full-stack.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <div class="contact-box reveal">
+                    <h2>Prêt à digitaliser votre activité ?</h2>
+                    <p style="max-width: 600px; margin: 20px auto 40px">
+                        Je suis disponible pour des projets nouveaux et des
+                        consultations stratégiques. Discutons de vos défis et
+                        trouvons la solution technique adaptée.
+                    </p>
+                    <div class="availability-badge">
+                        <span
+                            style="
+                                width: 10px;
+                                height: 10px;
+                                background: #34d399;
+                                border-radius: 50%;
+                                box-shadow: 0 0 10px #34d399;
+                            "
+                        ></span>
+                        Disponible pour nouveaux projets — Réponse sous 24h
+                    </div>
+                    <div class="contact-grid">
+                        <div class="contact-item">
+                            <h5>WhatsApp</h5>
+                            <a
+                                href="https://wa.me/237692519292?text=Bonjour%20Scofield%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio.%20Je%20souhaite%20discuter%20d%27un%20projet."
+                                target="_blank"
+                                >+237 692 51 92 92</a
+                            >
+                        </div>
+                        <div class="contact-item">
+                            <h5>Email</h5>
+                            <a href="mailto:lifeizibusiness45@gmail.com"
+                                >lifeizibusiness45@gmail.com</a
+                            >
+                        </div>
+                        <div class="contact-item">
+                            <h5>Localisation</h5>
+                            <span style="color: white">Douala / Remote</span>
+                        </div>
+                    </div>
+                    <div style="margin-top: 40px">
+                        <a
+                            href="https://wa.me/237692519292?text=Bonjour%20Scofield%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio.%20Je%20souhaite%20discuter%20d%27un%20projet."
+                            target="_blank"
+                            class="btn btn-whatsapp"
+                        >
+                            <svg
+                                width="20"
+                                height="20"
+                                fill="currentColor"
+                                viewBox="0 0 24 24"
+                            >
+                                <path
+                                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-8.68-2.031-9.67-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.248 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"
+                                />
+                            </svg>
+                            Discuter sur WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <div class="social-links">
+                    <a
+                        href="https://github.com/lifeizibusiness45-oss"
+                        target="_blank"
+                        aria-label="GitHub"
+                    >
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                            />
+                        </svg>
+                    </a>
+                    <a
+                        href="#"
+                        data-tooltip="Profil bientôt disponible"
+                        aria-label="LinkedIn"
+                    >
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                            />
+                        </svg>
+                    </a>
+                </div>
+                <p>&copy; 2025 Mohamed Ali. Solutions digitales sur mesure.</p>
+            </div>
+        </footer>
+
+        <a
+            href="https://wa.me/237692519292?text=Bonjour%20Scofield%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio.%20Je%20souhaite%20discuter%20d%27un%20projet."
+            target="_blank"
+            class="whatsapp-float"
+            aria-label="Contacter sur WhatsApp"
+        >
+            <svg viewBox="0 0 24 24">
+                <path
+                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-8.68-2.031-9.67-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.248 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"
+                />
+            </svg>
+            <span class="tooltip-text">Discuter sur WhatsApp</span>
+        </a>
+
+        <script>
+            // Canvas Animation
+            const canvas = document.getElementById("hero-canvas");
+            const ctx = canvas.getContext("2d");
+            let width,
+                height,
+                particles = [];
+            function resize() {
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = window.innerHeight;
+            }
+            class Particle {
+                constructor() {
+                    this.x = Math.random() * width;
+                    this.y = Math.random() * height;
+                    this.vx = (Math.random() - 0.5) * 0.5;
+                    this.vy = (Math.random() - 0.5) * 0.5;
+                    this.size = Math.random() * 2;
+                }
+                update() {
+                    this.x += this.vx;
+                    this.y += this.vy;
+                    if (this.x < 0 || this.x > width) this.vx *= -1;
+                    if (this.y < 0 || this.y > height) this.vy *= -1;
+                }
+                draw() {
+                    ctx.fillStyle = "rgba(37,99,235,0.5)";
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+            }
+            function initParticles() {
+                particles = [];
+                for (let i = 0; i < 50; i++) particles.push(new Particle());
+            }
+            function animate() {
+                ctx.clearRect(0, 0, width, height);
+                particles.forEach((p) => {
+                    p.update();
+                    p.draw();
+                });
+                particles.forEach((p1, i) =>
+                    particles.slice(i + 1).forEach((p2) => {
+                        const dx = p1.x - p2.x,
+                            dy = p1.y - p2.y,
+                            dist = Math.sqrt(dx * dx + dy * dy);
+                        if (dist < 150) {
+                            ctx.strokeStyle = `rgba(37,99,235,${
+                                1 - dist / 150
+                            })`;
+                            ctx.beginPath();
+                            ctx.moveTo(p1.x, p1.y);
+                            ctx.lineTo(p2.x, p2.y);
+                            ctx.stroke();
+                        }
+                    })
+                );
+                requestAnimationFrame(animate);
+            }
+            window.addEventListener("resize", () => {
+                resize();
+                initParticles();
+            });
+            resize();
+            initParticles();
+            animate();
+
+            // Scroll Reveal
+            const observer = new IntersectionObserver(
+                (entries) =>
+                    entries.forEach(
+                        (e) =>
+                            e.isIntersecting && e.target.classList.add("active")
+                    ),
+                { threshold: 0.1 }
+            );
+            document
+                .querySelectorAll(".reveal")
+                .forEach((el) => observer.observe(el));
+
+            // Mobile Menu
+            function toggleMenu() {
+                const nav = document.getElementById("nav-links");
+                const btn = document.querySelector(".mobile-menu-btn");
+                nav.classList.toggle("active");
+                btn.innerHTML = nav.classList.contains("active") ? "✕" : "☰";
+            }
+            document.querySelectorAll(".nav-links a").forEach(
+                (l) =>
+                    (l.onclick = () => {
+                        document
+                            .getElementById("nav-links")
+                            .classList.remove("active");
+                        document.querySelector(".mobile-menu-btn").innerHTML =
+                            "☰";
+                    })
+            );
+
+            // ========== GESTION VIDÉO DÉMO ==========
+            function openVideo(url, type) {
+                if (!url || url.startsWith("VIDEO_URL")) {
+                    alert(
+                        "Vidéo non encore ajoutée. Remplacez VIDEO_URL_X par votre vrai lien vidéo dans le code HTML."
+                    );
+                    return;
+                }
+                const modal = document.getElementById("videoModal");
+                const video = document.getElementById("modalVideo");
+                const iframe = document.getElementById("modalIframe");
+
+                // Détecter YouTube / Vimeo ou fichier local
+                if (url.includes("youtube.com") || url.includes("youtu.be")) {
+                    const videoId = url.includes("youtu.be")
+                        ? url.split("/").pop().split("?")[0]
+                        : new URLSearchParams(url.split("?")[1]).get("v");
+                    iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+                    iframe.style.display = "block";
+                    video.style.display = "none";
+                } else if (url.includes("vimeo.com")) {
+                    const videoId = url.split("/").pop();
+                    iframe.src = `https://player.vimeo.com/video/${videoId}?autoplay=1`;
+                    iframe.style.display = "block";
+                    video.style.display = "none";
+                } else {
+                    video.src = url;
+                    video.style.display = "block";
+                    iframe.style.display = "none";
+                    video.play();
+                }
+                modal.classList.add("open");
+                document.body.style.overflow = "hidden";
+            }
+
+            function closeVideo() {
+                const modal = document.getElementById("videoModal");
+                const video = document.getElementById("modalVideo");
+                const iframe = document.getElementById("modalIframe");
+                modal.classList.remove("open");
+                video.pause();
+                video.src = "";
+                iframe.src = "";
+                document.body.style.overflow = "";
+            }
+
+            function closeVideoOnBg(e) {
+                if (e.target === document.getElementById("videoModal"))
+                    closeVideo();
+            }
+
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape") closeVideo();
+            });
+        </script>
+    </body>
+</html>
